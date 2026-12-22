@@ -10,8 +10,14 @@
   box-sizing: border-box;
 }
 
+/* `max-height: 0` + `overflow: hidden`: the hidden source holds the whole document, and an
+   absolutely positioned box still extends the printed page area, so printing only some pages
+   produced trailing blank sheets. `height` stays auto so the source's own children lay out (and
+   are measured) exactly as before. Not a print-only rule: see the `break-before` note below. */
 [data-paged-react-source][data-paged-react-source-hidden="true"] {
   left: -100000px;
+  max-height: 0;
+  overflow: hidden;
   pointer-events: none;
   position: absolute;
   top: 0;
