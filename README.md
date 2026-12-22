@@ -2,8 +2,6 @@
 
 React components for building print-ready documents with automatic pagination.
 
-> This is an early-stage project. Its public API is not stable yet and may change between releases.
-
 The examples below use the expected npm package name:
 
 ```sh
